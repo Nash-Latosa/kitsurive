@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f0f0;
+}
+.container {
+    width: 95%;
+    max-width: 280px;
+    height: 90vh; 
+    padding: 20px;
+    background: white;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 25%;
+    margin-top: 20px;
+}
+
+.header h2 {
+    color: red;
+    margin: 0;
+}
+
+.close-btn {
+    font-size: 20px;
+    cursor: pointer;
+    margin-right: 10%;
+}
+
+.sub-title {
+    margin-left: 2px;
+    margin-top: 20%;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    
+}
+
+.hotline {
+    width: 90%;
+    background: #f6f6f6;
+    padding: 7px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icon-box {
+    width: 30px;
+    height: 30px;
+    background: #fff;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.details {
+    flex: 1;
+}
+
+.details .title {
+    margin: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.details .number {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.call-btn {
+    background: red;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+}

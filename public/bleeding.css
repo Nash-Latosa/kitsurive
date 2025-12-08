@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f0f0;
+}
+.phone {
+    width: 95%;
+    max-width: 280px;
+    height: 90vh; 
+    padding: 20px;
+    background: white;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.back-btn {
+    font-size: 24px;
+    color: black;
+    text-decoration: none;
+}
+
+
+.title {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.title .icon {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.title h2 {
+    color: red;
+    margin: 0;
+}
+
+
+.image-box {
+    margin-top: 15px;
+    position: relative;
+    text-align: center;
+}
+
+.main-image {
+    width: 50%;
+    max-width: 100px;
+    border-radius: 10px;
+}
+
+.main-video {
+    width: 80%;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto; 
+}
+
+
+
+.arrow {
+    position: absolute;
+    top: 45%;
+    background: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.left {
+    left: -10px;
+}
+
+.right {
+    right: -10px;
+}
+
+.steps-title {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.steps-list {
+    margin-top: 10px;
+}
+
+.step {
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+}
+
+.num {
+    background: #1e8b23;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+/* Animation container */
+.phone {
+    transition: transform 0.45s ease, opacity 0.45s ease;
+}
+
+/* Slide left (next page) */
+.slide-left {
+    transform: translateX(-100%);
+    opacity: 0;
+}
+
+/* Slide right (previous page) */
+.slide-right {
+    transform: translateX(100%);
+    opacity: 0;
+}

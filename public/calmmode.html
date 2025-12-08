@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calm Mode</title>
+    <link rel="stylesheet" href="calm.css" />
+</head>
+<body>
+
+    <div class="top-bar">
+        <div onclick="location='home.html'" class="back-btn">←</div>
+        <h1>Calm Mode</h1>
+    </div>
+
+    <div class="circle-container">
+        <div class="circle" id="breathingCircle"></div>
+        <div class="circle-light"></div>
+    </div>
+
+    <div class="instructions">
+        <h2 id="phase">Inhale</h2>
+        <p id="seconds">4</p>
+    </div>
+
+    <button id="startBtn">Start</button>
+
+    <p class="affirmation" id="affirmationText">You’re doing great.</p>
+
+    <script src="calm.js"></script>
+</body>
+</html>
