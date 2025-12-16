@@ -20,6 +20,7 @@
         <input type="text" placeholder="Search">
     </div>
 
+
    
     <div class="topics">
 
@@ -68,6 +69,66 @@
  
     <a href="calmmode.html" class="big-btn blue">Calm Mode</a>
     <a href="call.html" class="big-btn red">Emergency Hotlines</a>
-</div> 
+</div>
 </body>
+<script>
+const searchInput = document.querySelector(".search-box input");
+
+searchInput.addEventListener("input", function () {
+    let value = this.value.toLowerCase();
+
+
+    let topics = document.querySelectorAll(".topics .topic");
+    let resources = document.querySelector(".resources");
+    let calmModeBtn = document.querySelector(".big-btn.blue");
+    let emergencyBtn = document.querySelector(".big-btn.red");
+
+  
+    if (value === "") {
+        topics.forEach(t => t.style.display = "inline-block");
+        resources.style.display = "block";
+        calmModeBtn.style.display = "block";
+        emergencyBtn.style.display = "block";
+        return;
+    }
+
+
+    topics.forEach(t => t.style.display = "none"); 
+
+  
+    if ("cpr".includes(value)) topics[0].style.display = "inline-block";
+    if ("burn".includes(value)) topics[1].style.display = "inline-block";
+    if ("bleeding".includes(value)) topics[2].style.display = "inline-block";
+    if ("poison".includes(value)) topics[3].style.display = "inline-block";
+    if ("fractured".includes(value)) topics[4].style.display = "inline-block";
+    if ("sprain".includes(value)) topics[5].style.display = "inline-block";
+    if ("heatstroke".includes(value)) topics[6].style.display = "inline-block";
+    if ("choking".includes(value)) topics[7].style.display = "inline-block";
+    if ("snakebite".includes(value)) topics[8].style.display = "inline-block";
+    if ("shock".includes(value)) topics[9].style.display = "inline-block";
+    if ("hypothermia".includes(value)) topics[10].style.display = "inline-block";
+    if ("nosebleed".includes(value)) topics[11].style.display = "inline-block";
+   
+    if ("resources".includes(value)) {
+        resources.style.display = "block";
+    } else {
+        resources.style.display = "none";
+    }
+
+    
+    if ("calm mode".includes(value) || "calmmode".includes(value)) {
+        calmModeBtn.style.display = "block";
+    } else {
+        calmModeBtn.style.display = "none";
+    }
+
+    
+    if ("emergency hotlines".includes(value) || "hotlines".includes(value)) {
+        emergencyBtn.style.display = "block";
+    } else {
+        emergencyBtn.style.display = "none";
+    }
+});
+</script>
+
 </html>
